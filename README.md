@@ -11,6 +11,10 @@ is done.
 [![eval gate: item F1 0.800](https://img.shields.io/badge/eval_items_F1-0.800-blue)](#the-eval-gate)
 [![live demo: Railway trial](https://img.shields.io/badge/live_demo-Railway_trial-blue)](https://prepo-web-production.up.railway.app)
 
+![Prepo landing page: the pitch and a meeting decomposed into reviewable tickets](docs/screenshots/landing.jpg)
+
+![The seeded demo workspace: dashboard, overdue tickets, follow-ups and recent meetings](docs/screenshots/dashboard.jpg)
+
 This repository is being built against the specification in [`PREPO.md`](./PREPO.md).
 The shape of the built system, its trust boundaries and the decisions behind it
 are in [`ARCHITECTURE.md`](./ARCHITECTURE.md) and [`docs/adr/`](./docs/adr/README.md).
